@@ -1,0 +1,544 @@
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+html,
+body {
+    margin: 0px;
+    padding: 0px;
+    font-size: 16px;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #d8d0c1;
+}
+
+.wrapper {
+    width: 1024px;
+    max-width: 92%;
+    margin: auto;
+    padding: 20px 0px 20px 0px;
+}
+
+/* ============ menu ============ */
+
+.logo img {
+    width: 100px;
+    height: 100px;
+    margin: auto;
+    padding: 2px;
+    border-radius: 50px;
+    object-fit: cover;
+}
+
+.judul {
+    font-weight: bold;
+    font-size: 50px;
+    font-style: normal;
+    color: rgb(38, 10, 10);
+    height: 50px;
+    width: 300px;
+    padding: 20px;
+}
+
+nav {
+    background-color: #c9a3a3;
+    color: rgb(38, 10, 10);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(38, 10, 10, 0.15);
+}
+
+nav > .wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 17px;
+    flex-wrap: wrap;
+}
+
+.menu {
+    width: 50%;
+}
+
+.menu > ul {
+    display: flex;
+    list-style-type: none;
+    margin: 25px;
+    padding: 0px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.menu > ul > li > a {
+    text-decoration: none;
+    color: rgb(38, 10, 10);
+    position: relative;
+    padding-bottom: 4px;
+    transition: opacity 0.2s ease;
+}
+
+.menu > ul > li > a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 2px;
+    background-color: rgb(38, 10, 10);
+    transition: width 0.25s ease;
+}
+
+.menu > ul > li > a:hover::after {
+    width: 100%;
+}
+
+/* ============ background hero ============ */
+header {
+    background: url('../logo/background.jpeg');
+    height: 100vh;
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    letter-spacing: 5px;
+    text-shadow: 0 0 4px #e4b7b7;
+}
+
+.header-opacity {
+    background-color: #c0a2a2;
+    width: 100%;
+    height: 100%;
+    opacity: 0.4;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.header-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.header-background > h4 {
+    color: pink;
+    font-size: 3rem;
+    margin: 0px;
+    padding: 0px;
+}
+
+.header-background > h5 {
+    color: pink;
+    margin: 0px;
+    padding: 5px;
+    font-size: 7.5rem;
+    line-height: 5rem;
+    text-transform: uppercase;
+}
+
+.header-background > p {
+    color: pink;
+    letter-spacing: 3px;
+    margin-top: 20px;
+    font-style: italic;
+}
+
+/* ============ biodata ============ */
+#biodata {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 60px 20px;
+    scroll-margin-top: 90px;
+}
+
+#biodata h4 {
+    color: rgb(38, 10, 10);
+    font-size: 42px;
+    margin: 0 0 25px 0;
+    text-align: center;
+}
+
+#biodata .wrapper {
+    background-color: #EDE8DC;
+    padding: 45px 40px 35px 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(38, 10, 10, 0.15);
+    max-width: 600px;
+    width: 100%;
+    position: relative;
+    border-top: 5px solid #c9a3a3;
+}
+
+.biodata-avatar {
+    width: 84px;
+    height: 84px;
+    border-radius: 50%;
+    background-color: #c9a3a3;
+    color: rgb(38, 10, 10);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin: -78px auto 25px auto;
+    box-shadow: 0 6px 16px rgba(38, 10, 10, 0.25);
+    border: 4px solid #EDE8DC;
+}
+
+.biodata-rows {
+    display: flex;
+    flex-direction: column;
+}
+
+.biodata-row {
+    display: grid;
+    grid-template-columns: 190px 1fr;
+    gap: 20px;
+    align-items: baseline;
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(38, 10, 10, 0.12);
+}
+
+.biodata-row-last {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.biodata-row .label {
+    font-size: 0.75rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: rgb(38, 10, 10);
+    opacity: 0.6;
+}
+
+.biodata-row .value {
+    color: rgb(38, 10, 10);
+    font-size: 1.05rem;
+    line-height: 1.5;
+}
+
+/* ============ tentang saya ============ */
+#tentang-saya {
+    background-color: #C1CFA1;
+    color: rgb(38, 10, 10);
+    scroll-margin-top: 90px;
+}
+
+#tentang-saya > .wrapper {
+    padding: 50px 0px 50px 0px;
+}
+
+#tentang-saya > .wrapper > h4 {
+    text-align: center;
+    font-size: 2.8rem;
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+#tentang-saya > .wrapper > p {
+    text-align: center;
+    margin: 0px;
+    padding: 0px;
+    margin-bottom: 50px;
+}
+
+#tentang-saya .content-box {
+    display: flex;
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+#tentang-saya .foto {
+    flex: 1 1 220px;
+    text-align: center;
+}
+
+#tentang-saya .foto > img {
+    max-width: 65%;
+    border-radius: 50%;
+    box-shadow: 0 0 0 6px #EDE8DC;
+}
+
+#tentang-saya .desc {
+    flex: 2 1 400px;
+    padding: 60px 50px;
+    margin: 0px;
+    box-sizing: border-box;
+    background-color: pink;
+    border-radius: 50px;
+}
+
+#tentang-saya .desc p {
+    margin: 0;
+    font-style: italic;
+    line-height: 1.6;
+}
+
+/* ============ pendidikan ============ */
+#pendidikan {
+    background-color: #d8d0c1;
+    color: rgb(38, 10, 10);
+    scroll-margin-top: 90px;
+}
+
+#pendidikan > .wrapper {
+    padding: 60px 0;
+}
+
+#pendidikan h4 {
+    text-align: center;
+    font-size: 2.8rem;
+    margin: 0 0 50px 0;
+}
+
+.timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    max-width: 700px;
+    margin: auto;
+}
+
+.timeline-item {
+    display: flex;
+    gap: 20px;
+    align-items: stretch;
+}
+
+.timeline-year {
+    flex: 0 0 150px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    text-align: right;
+    color: rgb(38, 10, 10);
+}
+
+.timeline-card {
+    flex: 1;
+    background-color: #EDE8DC;
+    border-left: 4px solid #c9a3a3;
+    border-radius: 8px;
+    padding: 20px 25px;
+    box-shadow: 0 4px 12px rgba(38, 10, 10, 0.1);
+    transition: transform 0.2s ease;
+}
+
+.timeline-card:hover {
+    transform: translateX(6px);
+}
+
+.timeline-card h5 {
+    margin: 0 0 6px 0;
+    font-size: 1.2rem;
+}
+
+.timeline-card p {
+    margin: 0;
+}
+
+/* ============ pengalaman ============ */
+#pengalaman {
+    background-color: #C1CFA1;
+    color: rgb(38, 10, 10);
+    scroll-margin-top: 90px;
+}
+
+#pengalaman > .wrapper {
+    padding: 60px 0;
+}
+
+#pengalaman h4 {
+    text-align: center;
+    font-size: 2.8rem;
+    margin: 0 0 50px 0;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.exp-card {
+    background-color: #EDE8DC;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 0px 20px rgba(38, 10, 10, 0.12);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.exp-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 24px rgba(38, 10, 10, 0.2);
+}
+
+.exp-card h5 {
+    margin: 0 0 8px 0;
+    font-size: 1.2rem;
+}
+
+.exp-tahun {
+    display: inline-block;
+    background-color: #c9a3a3;
+    color: rgb(38, 10, 10);
+    font-size: 0.8rem;
+    font-weight: bold;
+    padding: 3px 12px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+}
+
+.exp-card p {
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* ============ kontak ============ */
+#kontak {
+    background-color: #d8d0c1;
+    color: rgb(38, 10, 10);
+    scroll-margin-top: 90px;
+}
+
+#kontak > .wrapper {
+    padding: 60px 0 30px 0;
+    text-align: center;
+}
+
+#kontak h4 {
+    font-size: 2.8rem;
+    margin: 0 0 15px 0;
+}
+
+#kontak > .wrapper > p {
+    margin: 0 0 40px 0;
+}
+
+.kontak-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 700px;
+    margin: auto;
+}
+
+.kontak-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    background-color: #EDE8DC;
+    color: rgb(38, 10, 10);
+    text-decoration: none;
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 0px 15px rgba(38, 10, 10, 0.1);
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.kontak-item:hover {
+    transform: translateY(-4px);
+    background-color: pink;
+}
+
+.kontak-label {
+    font-weight: bold;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    opacity: 0.7;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 0.85rem;
+    color: rgb(38, 10, 10);
+    opacity: 0.7;
+}
+
+/* ============ responsive ============ */
+@media (max-width: 768px) {
+    nav > .wrapper {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .judul {
+        width: auto;
+        text-align: center;
+    }
+
+    .menu {
+        width: 100%;
+    }
+
+    .menu > ul {
+        margin: 10px 0;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .header-background > h5 {
+        font-size: 3.5rem;
+        line-height: 3rem;
+    }
+
+    .header-background > h4 {
+        font-size: 2rem;
+    }
+
+    #biodata .wrapper {
+        padding: 40px 22px 25px 22px;
+    }
+
+    .biodata-row {
+        grid-template-columns: 1fr;
+        gap: 4px;
+    }
+
+    #tentang-saya .desc {
+        padding: 30px 25px;
+        border-radius: 25px;
+    }
+
+    .timeline-item {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .timeline-year {
+        justify-content: flex-start;
+        text-align: left;
+    }
+}
